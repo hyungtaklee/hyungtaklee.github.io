@@ -6,8 +6,10 @@ permalink: /teaching/2026-spring-coms-5720
 venue: "Iowa State University, Department of Computer Science"
 date: 2026-01-12
 location: "Ames, IA"
+cv_period: "Jan. 2026 – Dec. 2026"
+cv_summary: "Led two weekly recitation sections and held office hours for about 80 undergraduate and graduate students. Topics included search, constraint satisfaction, logic, probabilistic reasoning, and machine learning."
 ---
 
-Teaching assistant, January 2026 to present.
+Teaching assistant, January to December 2026.
 
-I lead two weekly recitation sections and hold office hours for this joint undergraduate/graduate course of about 80 students. Topics include search, constraint satisfaction problems, logic, probabilistic reasoning (Bayesian networks, MCMC, HMMs), and machine learning.
+I led two weekly recitation sections and held office hours for about 80 undergraduate and graduate students. The course covered search, constraint satisfaction problems, logic, probabilistic reasoning (Bayesian networks, MCMC, HMMs), and machine learning.

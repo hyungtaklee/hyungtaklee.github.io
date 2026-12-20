@@ -63,6 +63,7 @@
 }
 
 .cv-section h2 {
+  margin-top: 1.5rem;
   border-bottom: 1px solid var(--global-border-color);
   padding-bottom: 0.5rem;
   margin-bottom: 1rem;
@@ -88,8 +89,25 @@
 
 .cv-item-header {
   display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 1rem;
   justify-content: space-between;
-  margin-bottom: 0.5rem;
+  margin: 1.25rem 0 0.25rem;
+}
+
+.cv-item-header + p {
+  margin: 0 0 0.4rem;
+}
+
+.cv-section ul {
+  margin-top: 0.4rem;
+  padding-left: 1.3em;
+}
+
+.cv-publications li {
+  margin-bottom: 0.85rem;
+  overflow-wrap: anywhere;
 }
 
 .cv-item-title {
@@ -98,7 +116,13 @@
 }
 
 .cv-item-date {
+  font-weight: normal;
+  font-size: 0.9rem;
   color: var(--global-text-color);
+
+  @media screen and (max-width: $small) {
+    flex-basis: 100%;
+  }
 }
 
 .cv-item-subtitle {
