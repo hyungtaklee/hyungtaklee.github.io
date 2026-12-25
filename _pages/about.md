@@ -28,5 +28,5 @@ News
 ------
 * **Dec 2026** — Our paper [Monte Carlo Dropout-Based Fine-Tuning for LLMs](/publication/2026-01-01-uq-finetuning-llm) was accepted as a short paper at **ACM WSDM 2027**.
 * **Aug 2026** — Teaching assistant for *Principles of AI* (COMS 4720/5720) again, leading two recitation sections.
-* **Feb 2026** — My Korean patent on GAN-based fire data augmentation (KR 10-2931826) was registered.
+* **Feb 2026** — Our Korean patent on GAN-based fire data augmentation (KR 10-2931826) was registered.
 * **Jan 2026** — I started as a teaching assistant for *Principles of AI* (COMS 4720/5720) at Iowa State.
